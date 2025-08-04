@@ -41,3 +41,32 @@ If using a browser UI for AI, you can make a project and include it in "project 
 `npm install` -> [dist-cdn](node_modules/%40awesome.me/webawesome/dist-cdn) 
 which gives frontend auto-completion and CMD+click for Web awesome classes. 
 You can remove the duplicate dist folder to avoid duplicate auto-completion alternatives.  
+
+### How to Run the Project
+
+To run the project on your local machine, follow these steps.
+
+#### Step 1: Make Sure You Have the Necessary Tools Installed
+
+* Java Development Kit (JDK) 21 or higher
+* Gradle
+* PowerShell (for Windows)
+
+#### Step 2: Create and Run the Script
+
+1.  Open **PowerShell**.
+2.  Navigate to the project's root directory:
+    ```bash
+    cd C:\Users\admin\freelancer-test-repo
+    ```
+3.  Run the `run-app.ps1` script, which sets up the environment variables and launches the application.
+    ```bash
+    .\run-app.ps1
+    ```
+
+If you encounter an error related to the execution policy, run the following command once:
+    ```bash
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+    ```
+
+After a successful launch, you'll see logs in the console, and the application will be available at `http://localhost:8080`.

@@ -1,11 +1,11 @@
 .balance-row {
-    background: var(--wa-color-neutral-95);
-    border-top: 1px solid var(--wa-color-neutral-80);
+background: var(--wa-color-neutral-95);
+border-top: 1px solid var(--wa-color-neutral-80);
 }
 
 .balance-row td {
-    padding: var(--wa-space-s) var(--wa-space-xs);
-    font-weight: 500;
+padding: var(--wa-space-s) var(--wa-space-xs);
+font-weight: 500;
 }
 
 .balance-total {
